@@ -1,6 +1,6 @@
 cask "kty" do
-  version "0.2.26"
-  sha256 "f6788c1d1eeb814a42c5c9edfba4583709201e5276b26fc7a406570eb95a932b"
+  version "0.2.27"
+  sha256 "494d86b697da7c1c6ec57bcc9489a896a81f5b473358cdbd9e5d07295058a8aa"
 
   url "https://github.com/nickchef/homebrew-kty/releases/download/v#{version}/KTY-#{version}.dmg"
   name "KTY"
